@@ -27,3 +27,9 @@ http://localhost:63343/public/index.php
 
 Jakkolwiek domyślny folder został zmieniony - link musi być scalony z tym z konfiguracji do index.php
 
+
+======= Uruchomienie z poziomu node =======
+symfony server:start
+
+
+
